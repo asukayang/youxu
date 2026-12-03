@@ -1,0 +1,32 @@
+{
+  "name": "youxu-client",
+  "version": "0.1.1",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite --host 127.0.0.1",
+    "build": "vue-tsc --noEmit && vite build",
+    "test": "vitest run",
+    "api:types": "openapi-typescript ../../server/openapi.json -o src/openapi.d.ts"
+  },
+  "dependencies": {
+    "vue": "^3.5.22",
+    "vue-router": "^4.5.1",
+    "@nuxt/ui": "^4.2.0",
+    "tailwindcss": "^4.1.17",
+    "@fullcalendar/vue3": "^6.1.19",
+    "@fullcalendar/timegrid": "^6.1.19",
+    "@fullcalendar/core": "^6.1.19",
+    "lucide-vue-next": "^0.554.0",
+    "pinia": "^3.0.4"
+  },
+  "devDependencies": {
+    "vite": "^7.2.2",
+    "@vitejs/plugin-vue": "^6.0.2",
+    "vue-tsc": "^3.1.5",
+    "typescript": "~5.9.3",
+    "vitest": "^3.2.4",
+    "openapi-typescript": "^7.10.1",
+    "@types/node": "^22.18.0"
+  }
+}

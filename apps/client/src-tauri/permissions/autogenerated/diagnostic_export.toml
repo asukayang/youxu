@@ -1,0 +1,11 @@
+# Automatically generated - DO NOT EDIT!
+
+[[permission]]
+identifier = "allow-diagnostic-export"
+description = "Enables the diagnostic_export command without any pre-configured scope."
+commands.allow = ["diagnostic_export"]
+
+[[permission]]
+identifier = "deny-diagnostic-export"
+description = "Denies the diagnostic_export command without any pre-configured scope."
+commands.deny = ["diagnostic_export"]

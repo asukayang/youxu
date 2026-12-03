@@ -1,0 +1,1 @@
+{"identifier":"local-client","description":"Bundled workspace local API, chat stream and bounded diagnostics.","local":true,"windows":["main"],"permissions":["allow-api-request","allow-api-stream","allow-notify-reminder","allow-diagnostic-event","allow-diagnostic-read","allow-diagnostic-export"]}
